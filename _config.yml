@@ -1,0 +1,7 @@
+title: Latent Brain Project
+description: Teorías psicológicas como modelos de medida cerebrales. Grupo de Neuropsicología y Neuroimagen Funcional, Universitat Jaume I.
+theme: minima
+lang: es
+header_pages:
+  - investigacion.md
+  - publicaciones.md
